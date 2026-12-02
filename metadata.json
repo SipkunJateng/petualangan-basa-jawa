@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Peduli Lingkungan 3D",
+  "description": "Game edukasi 3D First-Person POV untuk melatih kepedulian lingkungan, pemilahan sampah, dan perawatan alam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
